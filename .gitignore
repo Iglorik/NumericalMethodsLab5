@@ -66,3 +66,10 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Experiment outputs
+/data/
+/figures/
+
+# Editor settings
+/.vscode/
